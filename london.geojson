@@ -1,0 +1,1148 @@
+{
+  "type": "FeatureCollection",
+  "generator": "overpass-turbo",
+  "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.",
+  "timestamp": "2026-01-05T14:25:29Z",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/259866356",
+        "camera:direction": "300",
+        "camera:mount": "pole",
+        "camera:type": "fixed",
+        "man_made": "surveillance",
+        "surveillance": "outdoor",
+        "surveillance:type": "camera",
+        "surveillance:zone": "traffic"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.4940283,
+          41.8905698
+        ]
+      },
+      "id": "node/259866356"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/366569122",
+        "camera:direction": "120",
+        "camera:mount": "pole",
+        "camera:type": "fixed",
+        "man_made": "surveillance",
+        "surveillance": "outdoor",
+        "surveillance:type": "camera",
+        "surveillance:zone": "traffic"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.4875745,
+          41.893054
+        ]
+      },
+      "id": "node/366569122"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/534612091",
+        "car_sharing": "yes",
+        "disabled": "yes",
+        "emergency": "yes",
+        "goods": "delivery",
+        "hgv": "private",
+        "man_made": "surveillance",
+        "motorcar:conditional": "private @ (Mo-Fr 06:30-18:00; Sa 14:00-18:00)",
+        "motorcycle": "yes",
+        "name": "Varco ZTL",
+        "psv": "yes",
+        "surveillance": "outdoor",
+        "taxi": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.4902777,
+          41.8925372
+        ]
+      },
+      "id": "node/534612091"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/1250499430",
+        "man_made": "surveillance",
+        "surveillance": "outdoor"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.4822771,
+          41.8993483
+        ]
+      },
+      "id": "node/1250499430"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/1603316081",
+        "car_sharing": "yes",
+        "disabled": "yes",
+        "emergency": "yes",
+        "goods": "delivery",
+        "hgv": "private",
+        "man_made": "surveillance",
+        "motorcar:conditional": "private @ (Mo-Th 06:30-18:00; Fr 06:30-18:00,23:00-03:00; Sa 14:00-19:00,23:00-03:00)",
+        "motorcycle": "yes",
+        "name": "Varco ZTL",
+        "psv": "yes",
+        "surveillance": "outdoor",
+        "taxi": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.4804546,
+          41.8912707
+        ]
+      },
+      "id": "node/1603316081"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/1603316084",
+        "car_sharing": "yes",
+        "disabled": "yes",
+        "emergency": "yes",
+        "goods": "delivery",
+        "hgv": "private",
+        "man_made": "surveillance",
+        "motorcar:conditional": "private @ (Mo-Th 06:30-18:00; Fr 06:30-18:00,23:00-03:00; Sa 14:00-19:00,23:00-03:00)",
+        "motorcycle": "yes",
+        "name": "Varco ZTL",
+        "psv": "yes",
+        "surveillance": "outdoor",
+        "taxi": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.4805052,
+          41.8912797
+        ]
+      },
+      "id": "node/1603316084"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/1995402555",
+        "description": "rilevazione transito su corsia preferenziale non autorizzato",
+        "man_made": "surveillance",
+        "surveillance": "outdoor"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.4905396,
+          41.8988821
+        ]
+      },
+      "id": "node/1995402555"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/2109314503",
+        "camera:mount": "wall",
+        "camera:type": "dome",
+        "check_date": "2024-10-14",
+        "height": "5",
+        "man_made": "surveillance",
+        "surveillance": "outdoor",
+        "surveillance:type": "camera",
+        "surveillance:zone": "building"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.4989167,
+          41.8977917
+        ]
+      },
+      "id": "node/2109314503"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/2126941293",
+        "car_sharing": "yes",
+        "disabled": "yes",
+        "emergency": "yes",
+        "goods": "delivery",
+        "hgv": "private",
+        "man_made": "surveillance",
+        "motorcar:conditional": "private @ (Mo-Th 06:30-18:00; Fr 06:30-18:00,23:00-03:00; Sa 14:00-19:00,23:00-03:00)",
+        "motorcycle": "yes",
+        "name": "Varco ZTL",
+        "psv": "yes",
+        "surveillance": "outdoor",
+        "taxi": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.4962245,
+          41.898897
+        ]
+      },
+      "id": "node/2126941293"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/2132314011",
+        "description": "rilevazione transito non autorizzato su corsia preferenziale",
+        "man_made": "surveillance",
+        "surveillance": "outdoor"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.487175,
+          41.8966449
+        ]
+      },
+      "id": "node/2132314011"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/2141800766",
+        "car_sharing": "yes",
+        "disabled": "yes",
+        "emergency": "yes",
+        "goods": "delivery",
+        "hgv": "private",
+        "man_made": "surveillance",
+        "motorcar:conditional": "private @ (Mo-Fr 06:30-18:00; Sa 14:00-18:00)",
+        "motorcycle": "yes",
+        "name": "Varco ZTL",
+        "surveillance": "outdoor",
+        "taxi": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.4956243,
+          41.8973187
+        ]
+      },
+      "id": "node/2141800766"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/2141800767",
+        "car_sharing": "yes",
+        "disabled": "yes",
+        "emergency": "yes",
+        "goods": "delivery",
+        "hgv": "private",
+        "man_made": "surveillance",
+        "motorcar:conditional": "private @ (Mo-Fr 06:30-18:00; Sa 14:00-18:00)",
+        "motorcycle": "yes",
+        "name": "Varco ZTL",
+        "psv": "yes",
+        "surveillance": "outdoor",
+        "taxi": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.4969062,
+          41.8994932
+        ]
+      },
+      "id": "node/2141800767"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/2141801677",
+        "car_sharing": "yes",
+        "disabled": "yes",
+        "emergency": "yes",
+        "goods": "delivery",
+        "hgv": "private",
+        "man_made": "surveillance",
+        "motorcar:conditional": "private @ (Mo-Th 06:30-18:00; Fr 06:30-18:00,23:00-03:00; Sa 14:00-19:00,23:00-03:00)",
+        "motorcycle": "yes",
+        "name": "Varco ZTL",
+        "psv": "yes",
+        "surveillance": "outdoor",
+        "taxi": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.4960914,
+          41.8985726
+        ]
+      },
+      "id": "node/2141801677"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/2142007236",
+        "car_sharing": "yes",
+        "emergency": "yes",
+        "goods": "delivery",
+        "hgv": "private",
+        "man_made": "surveillance",
+        "motorcar:conditional": "private @ [Nov-Apr (Fr-Sa 21:30-03:00); May-Jul (We-Sa 21:30-03:00); Aug off; Sep-Oct (Fr-Sa 21:30-03:00)]",
+        "motorcycle": "yes",
+        "name": "Varco ZTL",
+        "psv": "yes",
+        "surveillance": "outdoor"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.4774379,
+          41.8861732
+        ]
+      },
+      "id": "node/2142007236"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/2142007237",
+        "car_sharing": "yes",
+        "emergency": "yes",
+        "goods": "delivery",
+        "hgv": "private",
+        "man_made": "surveillance",
+        "motorcar:conditional": "private @ [Nov-Apr (Mo-Th 06:30-10:00); Fr-Sa (06:30-10:00,21:30-03:00; May-Jul (Mo-Tu 06:30-10:00); We-Sa (06:30-10:00,21:30-03:00); Aug (Mo-Sa 06:30-10:00); Sep-Oct (Mo-Th 06:30-10:00; Fr-Sa 06:30-10:00,21:30-03:00)]; (Mo-Sa 06:30-10:00; PH off)",
+        "motorcycle": "yes",
+        "name": "Varco ZTL",
+        "psv": "yes",
+        "surveillance": "outdoor"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.4786603,
+          41.8878372
+        ]
+      },
+      "id": "node/2142007237"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/2142007238",
+        "car_sharing": "yes",
+        "emergency": "yes",
+        "goods": "delivery",
+        "hgv": "private",
+        "man_made": "surveillance",
+        "motorcar:conditional": "private @ [Nov-Apr (Mo-Th 06:30-10:00); Fr-Sa (06:30-10:00,21:30-03:00; May-Jul (Mo-Tu 06:30-10:00); We-Sa (06:30-10:00,21:30-03:00); Aug (Mo-Sa 06:30-10:00); Sep-Oct (Mo-Th 06:30-10:00; Fr-Sa 06:30-10:00,21:30-03:00)]; (Mo-Sa 06:30-10:00; PH off)",
+        "motorcycle": "yes",
+        "name": "Varco ZTL",
+        "psv": "yes",
+        "surveillance": "outdoor"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.4774428,
+          41.8892747
+        ]
+      },
+      "id": "node/2142007238"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/2407423128",
+        "car_sharing": "yes",
+        "disabled": "yes",
+        "emergency": "yes",
+        "man_made": "surveillance",
+        "motorcar:conditional": "private @ (Fr 23:00-24:00; Sa 00:00-03:00,23:00-24:00; Su 00:00-03:00)",
+        "name": "Varco ZTL",
+        "psv": "yes",
+        "surveillance": "outdoor"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.4778667,
+          41.8802236
+        ]
+      },
+      "id": "node/2407423128"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/2408805746",
+        "man_made": "surveillance",
+        "surveillance": "public"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.5067365,
+          41.8904738
+        ]
+      },
+      "id": "node/2408805746"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/2959672886",
+        "car_sharing": "yes",
+        "disabled": "yes",
+        "emergency": "yes",
+        "goods": "delivery",
+        "hgv": "private",
+        "man_made": "surveillance",
+        "motorcar:conditional": "private @ (Mo-Fr 06:30-18:00; Sa 14:00-18:00)",
+        "motorcycle": "yes",
+        "name": "Varco ZTL",
+        "psv": "yes",
+        "surveillance": "outdoor",
+        "taxi": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.491385,
+          41.8927689
+        ]
+      },
+      "id": "node/2959672886"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/2959672887",
+        "car_sharing": "yes",
+        "disabled": "yes",
+        "emergency": "yes",
+        "goods": "delivery",
+        "hgv": "private",
+        "image": "https://www.flickr.com/photos/76225195@N07/15045664091/",
+        "man_made": "surveillance",
+        "motorcar:conditional": "private @ (Mo-Fr 06:30-18:00; Sa 14:00-18:00)",
+        "motorcycle": "yes",
+        "name": "Varco ZTL",
+        "surveillance": "outdoor",
+        "taxi": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.4908834,
+          41.8940947
+        ]
+      },
+      "id": "node/2959672887"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/6274132177",
+        "camera:angle": "130",
+        "camera:direction": "50",
+        "camera:mount": "wall",
+        "camera:type": "fixed",
+        "check_date": "2025-06-04",
+        "height": "4",
+        "man_made": "surveillance",
+        "surveillance": "public",
+        "surveillance:type": "camera",
+        "surveillance:zone": "building"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.4992752,
+          41.8978939
+        ]
+      },
+      "id": "node/6274132177"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/10865655475",
+        "camera:mount": "wall",
+        "camera:type": "fixed",
+        "man_made": "surveillance",
+        "surveillance": "public",
+        "surveillance:type": "camera",
+        "surveillance:zone": "shop"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.4908353,
+          41.8947707
+        ]
+      },
+      "id": "node/10865655475"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11265814469",
+        "car_sharing": "yes",
+        "disabled": "yes",
+        "emergency": "yes",
+        "goods": "delivery",
+        "hgv": "private",
+        "man_made": "surveillance",
+        "motorcar:conditional": "private @ (Mo-Th 06:30-18:00; Fr 06:30-18:00,23:00-03:00; Sa 14:00-19:00,23:00-03:00)",
+        "motorcycle": "yes",
+        "name": "Varco ZTL",
+        "psv": "yes",
+        "surveillance": "outdoor",
+        "taxi": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.4962376,
+          41.8989156
+        ]
+      },
+      "id": "node/11265814469"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11289570103",
+        "camera:direction": "285",
+        "camera:mount": "wall",
+        "camera:type": "fixed",
+        "contact:webcam": "https://www.skylinewebcams.com/fr/webcam/italia/lazio/roma/roma-colosseo.html",
+        "man_made": "surveillance",
+        "surveillance": "outdoor",
+        "surveillance:type": "camera",
+        "surveillance:zone": "area"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.4954648,
+          41.8901138
+        ]
+      },
+      "id": "node/11289570103"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11289662006",
+        "camera:direction": "195",
+        "camera:mount": "wall",
+        "camera:type": "fixed",
+        "man_made": "surveillance",
+        "surveillance": "outdoor",
+        "surveillance:type": "camera",
+        "surveillance:zone": "area"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.4954514,
+          41.8900915
+        ]
+      },
+      "id": "node/11289662006"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11289672297",
+        "camera:direction": "285",
+        "camera:mount": "wall",
+        "camera:type": "fixed",
+        "man_made": "surveillance",
+        "surveillance": "outdoor",
+        "surveillance:type": "camera",
+        "surveillance:zone": "street"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.4957099,
+          41.8901721
+        ]
+      },
+      "id": "node/11289672297"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11289681597",
+        "camera:direction": "115",
+        "camera:mount": "wall",
+        "camera:type": "fixed",
+        "man_made": "surveillance",
+        "surveillance": "outdoor",
+        "surveillance:type": "camera",
+        "surveillance:zone": "bank"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.4954247,
+          41.8898073
+        ]
+      },
+      "id": "node/11289681597"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11289684104",
+        "camera:direction": "285",
+        "camera:mount": "wall",
+        "camera:type": "fixed",
+        "man_made": "surveillance",
+        "surveillance": "outdoor",
+        "surveillance:type": "camera",
+        "surveillance:zone": "bank"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.4955425,
+          41.8897739
+        ]
+      },
+      "id": "node/11289684104"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11289684589",
+        "camera:direction": "170",
+        "camera:mount": "wall",
+        "camera:type": "fixed",
+        "man_made": "surveillance",
+        "surveillance": "outdoor",
+        "surveillance:type": "camera",
+        "surveillance:zone": "entrance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.4957127,
+          41.890157
+        ]
+      },
+      "id": "node/11289684589"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11289685731",
+        "camera:direction": "220",
+        "camera:mount": "wall",
+        "camera:type": "fixed",
+        "contact:webcam": "https://www.skylinewebcams.com/fr/webcam/italia/lazio/roma/colosseo.html",
+        "man_made": "surveillance",
+        "surveillance": "outdoor",
+        "surveillance:type": "camera",
+        "surveillance:zone": "street"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.4925077,
+          41.8914927
+        ]
+      },
+      "id": "node/11289685731"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11289688457",
+        "camera:direction": "170",
+        "camera:mount": "wall",
+        "camera:type": "fixed",
+        "contact:webcam": "https://www.skylinewebcams.com/fr/webcam/italia/lazio/roma/piazza-venezia.html",
+        "man_made": "surveillance",
+        "surveillance": "outdoor",
+        "surveillance:type": "camera",
+        "surveillance:zone": "area"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.4825266,
+          41.8968989
+        ]
+      },
+      "id": "node/11289688457"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/11486662374",
+        "camera:direction": "103",
+        "camera:mount": "wall",
+        "camera:type": "fixed",
+        "man_made": "surveillance",
+        "surveillance": "outdoor",
+        "surveillance:type": "camera"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.4957045,
+          41.8880897
+        ]
+      },
+      "id": "node/11486662374"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/12020537849",
+        "man_made": "surveillance",
+        "surveillance:type": "camera"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.4892469,
+          41.8979754
+        ]
+      },
+      "id": "node/12020537849"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/12020563415",
+        "man_made": "surveillance",
+        "surveillance:type": "camera"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.4892337,
+          41.897967
+        ]
+      },
+      "id": "node/12020563415"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/12020564544",
+        "man_made": "surveillance",
+        "surveillance:type": "camera"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.4892559,
+          41.8979629
+        ]
+      },
+      "id": "node/12020564544"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/12037268504",
+        "man_made": "surveillance",
+        "surveillance:type": "camera"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.4872258,
+          41.8924071
+        ]
+      },
+      "id": "node/12037268504"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/12041074891",
+        "man_made": "surveillance",
+        "surveillance:type": "camera"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.4869459,
+          41.8923087
+        ]
+      },
+      "id": "node/12041074891"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/12041113330",
+        "man_made": "surveillance",
+        "surveillance:type": "camera"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.4869719,
+          41.8922921
+        ]
+      },
+      "id": "node/12041113330"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/12041122769",
+        "man_made": "surveillance",
+        "surveillance:type": "camera"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.4869534,
+          41.8922794
+        ]
+      },
+      "id": "node/12041122769"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/12216917752",
+        "camera:direction": "75",
+        "camera:mount": "wall",
+        "camera:type": "fixed",
+        "man_made": "surveillance",
+        "surveillance": "public",
+        "surveillance:type": "camera"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.4779513,
+          41.8890695
+        ]
+      },
+      "id": "node/12216917752"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/12216917753",
+        "camera:direction": "255",
+        "camera:mount": "wall",
+        "camera:type": "fixed",
+        "man_made": "surveillance",
+        "surveillance": "public",
+        "surveillance:type": "camera"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.4780579,
+          41.8890841
+        ]
+      },
+      "id": "node/12216917753"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/12216917754",
+        "camera:direction": "140",
+        "camera:mount": "wall",
+        "camera:type": "fixed",
+        "man_made": "surveillance",
+        "surveillance": "public",
+        "surveillance:type": "camera"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.4780686,
+          41.8890819
+        ]
+      },
+      "id": "node/12216917754"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/12216917755",
+        "camera:direction": "205",
+        "camera:mount": "wall",
+        "camera:type": "fixed",
+        "man_made": "surveillance",
+        "surveillance": "public",
+        "surveillance:type": "camera"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.4779429,
+          41.8890644
+        ]
+      },
+      "id": "node/12216917755"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/12216917756",
+        "camera:direction": "190",
+        "camera:mount": "wall",
+        "camera:type": "fixed",
+        "man_made": "surveillance",
+        "surveillance": "public",
+        "surveillance:type": "camera"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.4770604,
+          41.8895142
+        ]
+      },
+      "id": "node/12216917756"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/12216917757",
+        "camera:direction": "110",
+        "camera:mount": "wall",
+        "camera:type": "fixed",
+        "man_made": "surveillance",
+        "surveillance": "public",
+        "surveillance:type": "camera"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.4769407,
+          41.8895604
+        ]
+      },
+      "id": "node/12216917757"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/12216917758",
+        "camera:direction": "100",
+        "camera:mount": "wall",
+        "camera:type": "fixed",
+        "man_made": "surveillance",
+        "surveillance": "public",
+        "surveillance:type": "camera"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.476988,
+          41.8893812
+        ]
+      },
+      "id": "node/12216917758"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/12216917759",
+        "camera:direction": "265",
+        "camera:mount": "wall",
+        "camera:type": "fixed",
+        "man_made": "surveillance",
+        "surveillance": "public",
+        "surveillance:type": "camera"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.4769746,
+          41.8893216
+        ]
+      },
+      "id": "node/12216917759"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/12216917760",
+        "camera:direction": "200",
+        "camera:mount": "wall",
+        "camera:type": "fixed",
+        "man_made": "surveillance",
+        "surveillance": "outdoor",
+        "surveillance:type": "camera"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.4770913,
+          41.8885544
+        ]
+      },
+      "id": "node/12216917760"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/12476490088",
+        "camera:direction": "30",
+        "camera:mount": "pole",
+        "camera:type": "fixed",
+        "man_made": "surveillance",
+        "surveillance": "outdoor",
+        "surveillance:type": "camera"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.4774833,
+          41.8937234
+        ]
+      },
+      "id": "node/12476490088"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/12623021024",
+        "man_made": "surveillance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.4842959,
+          41.8918138
+        ]
+      },
+      "id": "node/12623021024"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/12720398680",
+        "camera:direction": "80",
+        "camera:mount": "building",
+        "camera:type": "fixed",
+        "man_made": "surveillance",
+        "surveillance": "outdoor",
+        "surveillance:type": "camera",
+        "surveillance:zone": "street"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.4817407,
+          41.8976569
+        ]
+      },
+      "id": "node/12720398680"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/12720398681",
+        "direction": "180",
+        "man_made": "surveillance",
+        "surveillance": "outdoor",
+        "surveillance:type": "ALPR",
+        "surveillance:zone": "street"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.4819091,
+          41.8975855
+        ]
+      },
+      "id": "node/12720398681"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/12720398682",
+        "camera:direction": "1",
+        "camera:mount": "traffic_signals",
+        "camera:type": "fixed",
+        "man_made": "surveillance",
+        "surveillance": "outdoor",
+        "surveillance:type": "camera",
+        "surveillance:zone": "street"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.4820902,
+          41.8967763
+        ]
+      },
+      "id": "node/12720398682"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/12720398683",
+        "camera:mount": "building",
+        "camera:type": "dome",
+        "man_made": "surveillance",
+        "surveillance:type": "camera",
+        "surveillance:zone": "street"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.4822057,
+          41.8968241
+        ]
+      },
+      "id": "node/12720398683"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "@id": "node/13161852729",
+        "man_made": "surveillance"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.4994283,
+          41.8992653
+        ]
+      },
+      "id": "node/13161852729"
+    }
+  ]
+}

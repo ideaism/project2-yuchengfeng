@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive CCTV Map</title>
+    <script src='https://api.mapbox.com/mapbox-gl-js/v2.15.0/mapbox-gl.js'></script>
+    <link href='https://api.mapbox.com/mapbox-gl-js/v2.15.0/mapbox-gl.css' rel='stylesheet' />
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="mobile-warning">
+        <h1>SYSTEM ERROR</h1>
+        <p>Terminal access restricted.<br>Please access via desktop console.</p>
+    </div>
+
+    <nav class="hud-top">
+        <div class="logo">CCTV_SURVEILLANCE_NET // <span id="clock">00:00:00</span></div>
+        <div class="controls">
+            <button id="btn-london" class="nav-btn">LOC: LONDON</button>
+            <button id="btn-winchester" class="nav-btn">LOC: WINCHESTER</button>
+            <button id="btn-mission" class="nav-btn special">MISSION INFO</button>
+        </div>
+    </nav>
+
+    <div class="hud-panel">
+        <div class="panel-header">SYSTEM STATUS</div>
+        <div class="panel-content">
+            <p>TARGET: <span id="status-target">GLOBAL_VIEW</span></p>
+            <p>DENSITY: <span id="status-density">--</span></p>
+            <p>MODE: <span id="status-mode">STANDBY</span></p>
+            <div class="code-stream" id="code-stream">Waiting for input...</div>
+        </div>
+    </div>
+
+    <div id="map"></div>
+
+    <div id="mission-modal" class="modal hidden">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <h2>>> MISSION_BRIEF.txt</h2>
+            <div class="typewriter-text">
+                <p>PROJECT: MITV (Making the Invisible Visible)</p>
+                <p>SUBJECT: Urban Surveillance Analysis</p>
+                <br>
+                <p>OBJECTIVE:</p>
+                <p>Deciphering the invisible signals of control in our built environment. This interface contrasts the systemic, data-driven oppression of London's mass surveillance against the manual, ethnographic observation of Winchester.</p>
+                <br>
+                <p>STATUS: UNCLASSIFIED</p>
+                <p>AUTHOR: [yucheng feng]</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
