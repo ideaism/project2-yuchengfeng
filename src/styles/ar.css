@@ -44,6 +44,29 @@
   height: 100%;
 }
 
+/* AR.js spawns <video id="arjs-video"> on document.body by default. ARScene.tsx
+   re-parents it into .ar-scene__host so the camera feed actually fills the
+   stage instead of escaping to the page top. These rules size whatever video
+   or canvas AR.js attaches inside the host. */
+.ar-scene__host > video,
+.ar-scene__host #arjs-video {
+  position: absolute !important;
+  inset: 0 !important;
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: cover;
+  z-index: 0;
+}
+
+.ar-scene__host .a-canvas,
+.ar-scene__host canvas {
+  position: absolute !important;
+  inset: 0 !important;
+  width: 100% !important;
+  height: 100% !important;
+  z-index: 1;
+}
+
 .ar-scene__camera-placeholder {
   display: grid;
   place-items: center;
