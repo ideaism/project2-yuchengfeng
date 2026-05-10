@@ -102,6 +102,18 @@ function getLocalPublicAssetPath(path: string) {
   return `${LOCAL_PUBLIC_ROOT}/${normalizedPath}`;
 }
 
+// Prefix absolute /assets/... paths with Vite's base URL so they resolve
+// correctly when the app is deployed to a sub-path like GitHub Pages
+// (e.g. https://<user>.github.io/<repo>/).
+function withBaseUrl(path: string) {
+  if (!path.startsWith('/')) {
+    return path;
+  }
+  const base = import.meta.env.BASE_URL ?? '/';
+  const normalizedBase = base.endsWith('/') ? base.slice(0, -1) : base;
+  return `${normalizedBase}${path}`;
+}
+
 async function requestCameraAccess() {
   if (!window.isSecureContext && window.location.hostname !== 'localhost') {
     return 'unsupported' satisfies CameraPermissionState;
@@ -204,13 +216,15 @@ function ARScene({ mug, tilt }: ARSceneProps) {
   );
   const activeFragment = activeFragments[0];
   const fallbackPath = `/object/${mug.slug}`;
+  const markerFetchPath = withBaseUrl(mug.markerPatternPath);
+  const modelFetchPath = mug.modelPath ? withBaseUrl(mug.modelPath) : undefined;
   const markerLocalPath = getLocalPublicAssetPath(mug.markerPatternPath);
 
   useEffect(() => {
     let isCurrent = true;
 
     setMarkerAssetState('unchecked');
-    void checkMarkerAsset(mug.markerPatternPath).then((nextMarkerAssetState) => {
+    void checkMarkerAsset(markerFetchPath).then((nextMarkerAssetState) => {
       if (!isCurrent) {
         return;
       }
@@ -221,7 +235,7 @@ function ARScene({ mug, tilt }: ARSceneProps) {
     return () => {
       isCurrent = false;
     };
-  }, [mug.markerPatternPath]);
+  }, [markerFetchPath]);
 
   const mountArScene = useCallback(() => {
     const sceneHost = sceneHostRef.current;
@@ -230,7 +244,7 @@ function ARScene({ mug, tilt }: ARSceneProps) {
       return;
     }
 
-    sceneHost.innerHTML = buildSceneMarkup(mug.markerPatternPath, mug.modelPath);
+    sceneHost.innerHTML = buildSceneMarkup(markerFetchPath, modelFetchPath);
     const marker = sceneHost.querySelector('a-marker');
 
     if (marker) {
@@ -238,8 +252,31 @@ function ARScene({ mug, tilt }: ARSceneProps) {
       marker.addEventListener('markerLost', () => setMarkerTrackingState('lost'));
     }
 
+    // AR.js appends `<video id="arjs-video">` directly to <body>, which leaves
+    // the camera feed floating outside the stage container. Move it inside the
+    // host as soon as it shows up so the CSS in ar.css can frame it.
+    const adoptArJsVideo = () => {
+      const arjsVideo = document.getElementById('arjs-video');
+      if (arjsVideo && arjsVideo.parentElement !== sceneHost) {
+        sceneHost.prepend(arjsVideo);
+        return true;
+      }
+      return false;
+    };
+
+    if (!adoptArJsVideo()) {
+      const observer = new MutationObserver(() => {
+        if (adoptArJsVideo()) {
+          observer.disconnect();
+        }
+      });
+      observer.observe(document.body, { childList: true });
+      // Safety net: stop watching after ~10 seconds even if AR.js never spawns one.
+      window.setTimeout(() => observer.disconnect(), 10_000);
+    }
+
     setMarkerTrackingState('scanning');
-  }, [mug.markerPatternPath, mug.modelPath]);
+  }, [markerFetchPath, modelFetchPath]);
 
   const startAr = useCallback(async () => {
     setStatusMessage(undefined);
@@ -254,7 +291,7 @@ function ARScene({ mug, tilt }: ARSceneProps) {
       return;
     }
 
-    const nextMarkerAssetState = await checkMarkerAsset(mug.markerPatternPath);
+    const nextMarkerAssetState = await checkMarkerAsset(markerFetchPath);
     setMarkerAssetState(nextMarkerAssetState);
 
     if (nextMarkerAssetState !== 'available') {
@@ -285,7 +322,7 @@ function ARScene({ mug, tilt }: ARSceneProps) {
         'The AR.js scripts could not be loaded in this environment. The archive overlay remains available below.',
       );
     }
-  }, [markerLocalPath, mountArScene, mug.markerPatternPath]);
+  }, [markerFetchPath, markerLocalPath, mountArScene]);
 
   const markerStatus =
     markerAssetState === 'missing'
@@ -384,11 +421,12 @@ function ARScene({ mug, tilt }: ARSceneProps) {
       </div>
 
       <CameraPermissionNotice
-        state={
-          markerAssetState === 'missing' || markerAssetState === 'invalid'
-            ? 'markerMissing'
-            : cameraState
-        }
+        // The .ar-marker-missing aside above already surfaces a missing/invalid
+        // marker, so don't force the notice into markerMissing on mount — that
+        // hides the Start button before the user can even probe camera access.
+        // startAr() still re-checks the marker and will flip cameraState to
+        // 'markerMissing' itself if needed.
+        state={cameraState}
         fallbackPath={fallbackPath}
         onRequestCamera={() => {
           void startAr();
